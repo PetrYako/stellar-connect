@@ -1,0 +1,43 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Release artifacts and build outputs
+app/release/
+*.apk
+*.aab
+
+# Signing keys - NEVER commit these
+*.keystore
+*.jks
+*.key
+*.pem
+signing.properties
+
+# Secrets and local config
+secrets.properties
+.env
+.env.local
+*.properties.local
+
+# Firebase (if added)
+google-services.json
+GoogleService-Info.plist
+
+# Claude Code settings (optional)
+.claude/
+
+.idea
+.kotlin

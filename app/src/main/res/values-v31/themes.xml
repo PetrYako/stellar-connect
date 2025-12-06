@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.StoriesInTheSky.Splash" parent="Theme.SplashScreen.IconBackground">
+        <!-- Set the splash screen background to match your app -->
+        <item name="android:windowSplashScreenBackground">#1E293B</item>
+        <!-- Set the splash screen icon (your app icon) -->
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/logo</item>
+        <!-- Icon background is already included in the vector drawable -->
+        <!-- <item name="android:windowSplashScreenIconBackgroundColor">#8B5CF6</item> -->
+        <!-- How long to show the splash screen -->
+        <item name="android:windowSplashScreenAnimationDuration">300</item>
+        <!-- Post splash screen theme -->
+        <item name="postSplashScreenTheme">@style/Theme.StoriesInTheSky</item>
+    </style>
+</resources>

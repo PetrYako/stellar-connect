@@ -1,0 +1,224 @@
+<resources>
+    <string name="app_name">Stellar Connect</string>
+
+    <!-- Common Actions -->
+    <string name="continue_button">Weiter</string>
+    <string name="start_playing">Los geht\'s!</string>
+    <string name="skip_tutorial">Überspringen</string>
+
+    <!-- Main Screen -->
+    <string name="main_subtitle">Verbinde Sterne, löse Rätsel</string>
+    <string name="play_button">Spielen</string>
+    <string name="levels_button">Level</string>
+
+    <!-- Tutorial Messages -->
+    <string name="tutorial_welcome_title">Willkommen!</string>
+    <string name="tutorial_welcome_message">Verbinde die Sterne zu einem L, um zu lernen, wie man spielt.</string>
+    <string name="tutorial_select_star_title">Stern wählen</string>
+    <string name="tutorial_select_star_message">Berühre den ersten Stern und ziehe eine Linie zum zweiten Stern, um sie zu verbinden.</string>
+    <string name="tutorial_great_job_title">Super!</string>
+    <string name="tutorial_great_job_message">Erste Verbindung geschafft! Jetzt eine falsche versuchen.</string>
+    <string name="tutorial_wrong_connection_title">Falsche Verbindung</string>
+    <string name="tutorial_wrong_connection_message">Verbinde diese Sterne diagonal. Das ist falsch - schau was passiert!</string>
+    <string name="tutorial_hearts_system_title">Herz-System</string>
+    <string name="tutorial_hearts_system_message">Du hast ein Herz verloren! Falsche Verbindungen kosten 1 Herz.</string>
+    <string name="tutorial_hints_available_title">Tipps verfügbar</string>
+    <string name="tutorial_hints_available_message">Hängst fest? Nutze Tipp für eine Verbindung. Probier\'s!</string>
+    <string name="tutorial_complete_puzzle_title">Rätsel lösen</string>
+    <string name="tutorial_complete_puzzle_message">Vervollständige das Sternbild, indem du die Sterne verbindest.</string>
+    <string name="tutorial_complete_title">Tutorial fertig!</string>
+    <string name="tutorial_complete_message">Klasse! Du bist bereit, die Sternbilder zu erkunden.</string>
+
+    <!-- Game Interface -->
+    <string name="no_hints_button">Keine Tipps</string>
+    <string name="ad_button">+1 (Werbung)</string>
+    <string name="restart_button">Neustart</string>
+
+    <!-- Completion Messages -->
+    <string name="completion_perfect">Perfekt!</string>
+    <string name="completion_great_job">Klasse!</string>
+    <string name="completion_well_done">Gut gemacht!</string>
+    <string name="completion_puzzle_complete">Geschafft!</string>
+    <string name="menu_button">Menü</string>
+    <string name="next_level_button">Weiter</string>
+    <string name="back_to_menu_button">Menü</string>
+
+    <!-- Level Failed -->
+    <string name="level_failed_title">Keine Herzen!</string>
+    <string name="level_failed_message">Hol dir mehr Herzen zum Weiterspielen!</string>
+    <string name="watch_ad_for_heart">Werbung ansehen</string>
+    <string name="wait_button">Warte %1$dm</string>
+
+    <!-- Level Selection -->
+    <string name="difficulty_easy">Leicht</string>
+    <string name="difficulty_medium">Mittel</string>
+    <string name="difficulty_hard">Schwer</string>
+    <string name="difficulty_expert">Experte</string>
+
+    <!-- Puzzle Names -->
+    <string name="puzzle_square">Quadrat</string>
+    <string name="puzzle_diamond">Diamant</string>
+    <string name="puzzle_house">Haus</string>
+    <string name="puzzle_star">Stern</string>
+    <string name="puzzle_hexagon">Sechseck</string>
+    <string name="puzzle_orion">Orion</string>
+
+    <!-- Puzzle Descriptions -->
+    <string name="puzzle_square_description">Bilde ein Quadrat</string>
+    <string name="puzzle_diamond_description">Forme einen Diamanten</string>
+    <string name="puzzle_house_description">Zeichne ein Haus</string>
+    <string name="puzzle_star_description">Erstelle einen Stern</string>
+    <string name="puzzle_hexagon_description">Forme ein Sechseck</string>
+    <string name="puzzle_orion_description">Baue Orions Gürtel</string>
+
+    <!-- Additional Easy Puzzles -->
+    <string name="puzzle_triangle">Dreieck</string>
+    <string name="puzzle_triangle_description">Erstelle ein einfaches Dreieck</string>
+    <string name="puzzle_line">Linie</string>
+    <string name="puzzle_line_description">Verbinde Sterne in einer Linie</string>
+    <string name="puzzle_cross">Kreuz</string>
+    <string name="puzzle_cross_description">Forme ein Kreuz</string>
+    <string name="puzzle_arrow">Pfeil</string>
+    <string name="puzzle_arrow_description">Erstelle einen Pfeil nach oben</string>
+    <string name="puzzle_lshape">L-Form</string>
+    <string name="puzzle_lshape_description">Forme ein L</string>
+    <string name="puzzle_bridge">Brücke</string>
+    <string name="puzzle_bridge_description">Baue eine Brücke über die Lücke</string>
+    <string name="puzzle_circle">Kreis</string>
+    <string name="puzzle_circle_description">Forme einen Kreis mit 6 Sternen</string>
+
+    <!-- Additional Medium Puzzles -->
+    <string name="puzzle_heart">Herz</string>
+    <string name="puzzle_heart_description">Erstelle eine Herzform</string>
+    <string name="puzzle_butterfly">Schmetterling</string>
+    <string name="puzzle_butterfly_description">Forme einen Schmetterling</string>
+    <string name="puzzle_fish">Fisch</string>
+    <string name="puzzle_fish_description">Erstelle einen einfachen Fisch</string>
+    <string name="puzzle_tree">Baum</string>
+    <string name="puzzle_tree_description">Zeichne einen einfachen Baum</string>
+    <string name="puzzle_boat">Boot</string>
+    <string name="puzzle_boat_description">Erstelle ein Segelboot</string>
+    <string name="puzzle_pentagon">Fünfeck</string>
+    <string name="puzzle_pentagon_description">Forme eine fünfseitige Figur</string>
+    <string name="puzzle_octagon">Achteck</string>
+    <string name="puzzle_octagon_description">Erstelle eine achtseitige Figur</string>
+    <string name="puzzle_letter_a">Buchstabe A</string>
+    <string name="puzzle_letter_a_description">Forme den Buchstaben A</string>
+    <string name="puzzle_letter_w">Buchstabe W</string>
+    <string name="puzzle_letter_w_description">Erstelle den Buchstaben W</string>
+    <string name="puzzle_letter_z">Buchstabe Z</string>
+    <string name="puzzle_letter_z_description">Zeichne den Buchstaben Z</string>
+
+    <!-- Additional Hard Puzzles -->
+    <string name="puzzle_big_dipper">Großer Wagen</string>
+    <string name="puzzle_big_dipper_description">Erstelle das Sternbild Großer Wagen</string>
+    <string name="puzzle_little_dipper">Kleiner Wagen</string>
+    <string name="puzzle_little_dipper_description">Forme den Kleinen Wagen</string>
+    <string name="puzzle_scorpio">Skorpion</string>
+    <string name="puzzle_scorpio_description">Zeichne das Sternbild Skorpion</string>
+    <string name="puzzle_leo">Löwe</string>
+    <string name="puzzle_leo_description">Erstelle den Löwen</string>
+    <string name="puzzle_sagittarius">Schütze</string>
+    <string name="puzzle_sagittarius_description">Forme den Bogenschützen</string>
+    <string name="puzzle_snowflake">Schneeflocke</string>
+    <string name="puzzle_snowflake_description">Erstelle ein Schneeflockenmuster</string>
+    <string name="puzzle_spider_web">Spinnennetz</string>
+    <string name="puzzle_spider_web_description">Webe ein Spinnennetz</string>
+    <string name="puzzle_celtic_knot">Keltischer Knoten</string>
+    <string name="puzzle_celtic_knot_description">Forme einen keltischen Knoten</string>
+    <string name="puzzle_infinity">Unendlichkeit</string>
+    <string name="puzzle_infinity_description">Zeichne das Unendlichkeitssymbol</string>
+    <string name="puzzle_spiral_galaxy">Spiralgalaxie</string>
+    <string name="puzzle_spiral_galaxy_description">Erstelle eine Spiralgalaxie</string>
+    <string name="puzzle_crystal">Kristall</string>
+    <string name="puzzle_crystal_description">Forme eine Kristallstruktur</string>
+    <string name="puzzle_lightning">Blitz</string>
+    <string name="puzzle_lightning_description">Erstelle einen Blitz</string>
+    <string name="puzzle_compass_rose">Windrose</string>
+    <string name="puzzle_compass_rose_description">Zeichne eine Windrose</string>
+
+    <!-- Additional Expert Puzzles -->
+    <string name="puzzle_cassiopeia">Kassiopeia</string>
+    <string name="puzzle_cassiopeia_description">Forme den Thron der Königin</string>
+    <string name="puzzle_cygnus">Schwan</string>
+    <string name="puzzle_cygnus_description">Erstelle das Sternbild Schwan</string>
+    <string name="puzzle_pegasus">Pegasus</string>
+    <string name="puzzle_pegasus_description">Zeichne das geflügelte Pferd</string>
+    <string name="puzzle_draco">Drache</string>
+    <string name="puzzle_draco_description">Forme das Sternbild Drache</string>
+    <string name="puzzle_andromeda">Andromeda</string>
+    <string name="puzzle_andromeda_description">Erstelle das Sternbild der Prinzessin</string>
+    <string name="puzzle_perseus">Perseus</string>
+    <string name="puzzle_perseus_description">Zeichne das Sternbild des Helden</string>
+    <string name="puzzle_gemini">Zwillinge</string>
+    <string name="puzzle_gemini_description">Erstelle das Sternbild Zwillinge</string>
+    <string name="puzzle_taurus">Stier</string>
+    <string name="puzzle_taurus_description">Forme das Sternbild Stier</string>
+    <string name="puzzle_virgo">Jungfrau</string>
+    <string name="puzzle_virgo_description">Zeichne das Sternbild Jungfrau</string>
+    <string name="puzzle_double_helix">Doppelhelix</string>
+    <string name="puzzle_double_helix_description">Erstelle eine DNA-Doppelhelix</string>
+    <string name="puzzle_fractal_tree">Fraktaler Baum</string>
+    <string name="puzzle_fractal_tree_description">Zeichne ein fraktales Baummuster</string>
+    <string name="puzzle_mobius_strip">Möbiusband</string>
+    <string name="puzzle_mobius_strip_description">Forme ein Möbiusband</string>
+    <string name="puzzle_hypercube">Hyperwürfel</string>
+    <string name="puzzle_hypercube_description">Erstelle eine 4D-Hyperwürfel-Projektion</string>
+    <string name="puzzle_grand_finale">Großes Finale</string>
+    <string name="puzzle_grand_finale_description">Die ultimative Sternbild-Herausforderung</string>
+
+    <string name="puzzle_red_giant_description">Eine gewaltige Sternenhülle</string>
+    <string name="puzzle_hourglass">Sanduhr</string>
+    <string name="puzzle_hourglass_description">Erstelle eine Sanduhrform</string>
+    <string name="puzzle_music_note">Musiknote</string>
+    <string name="puzzle_music_note_description">Zeichne eine Musiknote</string>
+    <string name="puzzle_key">Schlüssel</string>
+    <string name="puzzle_key_description">Forme einen antiken Schlüssel</string>
+    <string name="puzzle_anchor">Anker</string>
+    <string name="puzzle_anchor_description">Wirf einen Anker</string>
+    <string name="puzzle_crescent_moon">Mondsichel</string>
+    <string name="puzzle_crescent_moon_description">Forme eine Mondsichel</string>
+    <string name="puzzle_phoenix">Phönix</string>
+    <string name="puzzle_phoenix_description">Aufstieg des Phönix</string>
+    <string name="puzzle_dragon_head">Drachenkopf</string>
+    <string name="puzzle_dragon_head_description">Erwecke den Drachen</string>
+    <string name="puzzle_maze_pattern">Labyrinth-Muster</string>
+    <string name="puzzle_maze_pattern_description">Navigiere durch das Labyrinth</string>
+    <string name="puzzle_constellation_map">Sternenkarte</string>
+    <string name="puzzle_constellation_map_description">Kartiere die Sterne</string>
+    <string name="puzzle_yin_yang">Yin Yang</string>
+    <string name="puzzle_yin_yang_description">Bringe die Kräfte ins Gleichgewicht</string>
+
+    <!-- Content Descriptions (Accessibility) -->
+    <string name="cd_back">Zurück</string>
+    <string name="cd_locked">Gesperrt</string>
+    <string name="cd_enable_vibration">Vibration aktivieren</string>
+    <string name="cd_disable_vibration">Vibration deaktivieren</string>
+    <string name="cd_unmute">Ton an</string>
+    <string name="cd_mute">Stumm</string>
+    <string name="cd_watch_ad">Werbung ansehen</string>
+
+    <!-- Language Selection -->
+    <string name="cd_language_selector">Sprache wählen</string>
+    <string name="puzzle_supernova">Supernova</string>
+    <string name="puzzle_supernova_description">Entfessle einen strahlenden Sternenregen</string>
+    <string name="puzzle_nebula">Nebel</string>
+    <string name="puzzle_nebula_description">Schlängle dich durch eine wolkenartige Formation</string>
+    <string name="puzzle_pulsar">Pulsar</string>
+    <string name="puzzle_pulsar_description">Ein rhythmisches Sternenbild</string>
+    <string name="puzzle_quasar">Quasar</string>
+    <string name="puzzle_quasar_description">Intensive Strahlen durchkreuzen die Leere</string>
+    <string name="puzzle_black_hole">Schwarzes Loch</string>
+    <string name="puzzle_black_hole_description">Krümme die Bahnen um die Schwerkraft</string>
+    <string name="puzzle_event_horizon">Ereignishorizont</string>
+    <string name="puzzle_event_horizon_description">Am Rande des Nichts entlang</string>
+    <string name="puzzle_wormhole">Wurmloch</string>
+    <string name="puzzle_wormhole_description">Verbinde ferne Punkte im Raum</string>
+    <string name="puzzle_dark_matter">Dunkle Materie</string>
+    <string name="puzzle_dark_matter_description">Folge der unsichtbaren Struktur</string>
+    <string name="puzzle_exoplanet">Exoplanet</string>
+    <string name="puzzle_exoplanet_description">Umlaufbahnen und Transite</string>
+    <string name="puzzle_red_giant">Roter Riese</string>
+
+    <!-- Game Stats -->
+</resources>

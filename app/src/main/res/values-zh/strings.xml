@@ -1,0 +1,224 @@
+<resources>
+    <string name="app_name">星际连线</string>
+
+    <!-- Common Actions -->
+    <string name="continue_button">继续</string>
+    <string name="start_playing">开始游戏！</string>
+    <string name="skip_tutorial">跳过</string>
+
+    <!-- Main Screen -->
+    <string name="main_subtitle">连接星星，解开谜题</string>
+    <string name="play_button">开始</string>
+    <string name="levels_button">关卡</string>
+
+    <!-- Tutorial Messages -->
+    <string name="tutorial_welcome_title">欢迎！</string>
+    <string name="tutorial_welcome_message">连接星星，组成 L 形，即可学会如何游戏。</string>
+    <string name="tutorial_select_star_title">选择星星</string>
+    <string name="tutorial_select_star_message">触摸第一颗星星，然后画一条线连接到第二颗星星。</string>
+    <string name="tutorial_great_job_title">很好！</string>
+    <string name="tutorial_great_job_message">第一次连接成功！现在试试错误连接。</string>
+    <string name="tutorial_wrong_connection_title">尝试错误连接</string>
+    <string name="tutorial_wrong_connection_message">对角连接这些星星。这是错误的，看看会发生什么！</string>
+    <string name="tutorial_hearts_system_title">生命系统</string>
+    <string name="tutorial_hearts_system_message">失去了一颗心！错误连接会扣除1颗心。</string>
+    <string name="tutorial_hints_available_title">提示可用</string>
+    <string name="tutorial_hints_available_message">卡住了？使用提示显示连接。试试看！</string>
+    <string name="tutorial_complete_puzzle_title">完成谜题</string>
+    <string name="tutorial_complete_puzzle_message">连接星星，完成星座。</string>
+    <string name="tutorial_complete_title">教程完成！</string>
+    <string name="tutorial_complete_message">太棒了！准备探索星座吧。</string>
+
+    <!-- Game Interface -->
+    <string name="no_hints_button">无提示</string>
+    <string name="ad_button">+1 (广告)</string>
+    <string name="restart_button">重玩</string>
+
+    <!-- Completion Messages -->
+    <string name="completion_perfect">完美！</string>
+    <string name="completion_great_job">太棒了！</string>
+    <string name="completion_well_done">做得好！</string>
+    <string name="completion_puzzle_complete">完成！</string>
+    <string name="menu_button">菜单</string>
+    <string name="next_level_button">下一关</string>
+    <string name="back_to_menu_button">菜单</string>
+
+    <!-- Level Failed -->
+    <string name="level_failed_title">没有生命！</string>
+    <string name="level_failed_message">获取更多生命以继续！</string>
+    <string name="watch_ad_for_heart">看广告</string>
+    <string name="wait_button">等待 %1$d分</string>
+
+    <!-- Level Selection -->
+    <string name="difficulty_easy">简单</string>
+    <string name="difficulty_medium">中等</string>
+    <string name="difficulty_hard">困难</string>
+    <string name="difficulty_expert">专家</string>
+
+    <!-- Puzzle Names -->
+    <string name="puzzle_square">正方形</string>
+    <string name="puzzle_diamond">菱形</string>
+    <string name="puzzle_house">房子</string>
+    <string name="puzzle_star">星星</string>
+    <string name="puzzle_hexagon">六边形</string>
+    <string name="puzzle_orion">猎户座</string>
+
+    <!-- Puzzle Descriptions -->
+    <string name="puzzle_square_description">组成正方形</string>
+    <string name="puzzle_diamond_description">形成菱形</string>
+    <string name="puzzle_house_description">画出房子</string>
+    <string name="puzzle_star_description">创造星星</string>
+    <string name="puzzle_hexagon_description">形成六边形</string>
+    <string name="puzzle_orion_description">构建猎户腰带</string>
+
+    <!-- Additional Easy Puzzles -->
+    <string name="puzzle_triangle">三角形</string>
+    <string name="puzzle_triangle_description">创建一个简单的三角形</string>
+    <string name="puzzle_line">直线</string>
+    <string name="puzzle_line_description">用直线连接星星</string>
+    <string name="puzzle_cross">十字</string>
+    <string name="puzzle_cross_description">形成十字形状</string>
+    <string name="puzzle_arrow">箭头</string>
+    <string name="puzzle_arrow_description">创建一个向上的箭头</string>
+    <string name="puzzle_lshape">L形</string>
+    <string name="puzzle_lshape_description">形成L形状</string>
+    <string name="puzzle_bridge">桥梁</string>
+    <string name="puzzle_bridge_description">在缺口上建造一座桥</string>
+    <string name="puzzle_circle">圆形</string>
+    <string name="puzzle_circle_description">用6颗星星形成一个圆圈</string>
+
+    <!-- Additional Medium Puzzles -->
+    <string name="puzzle_heart">心形</string>
+    <string name="puzzle_heart_description">创建一个心形</string>
+    <string name="puzzle_butterfly">蝴蝶</string>
+    <string name="puzzle_butterfly_description">形成蝴蝶形状</string>
+    <string name="puzzle_fish">鱼</string>
+    <string name="puzzle_fish_description">创建一条简单的鱼</string>
+    <string name="puzzle_tree">树</string>
+    <string name="puzzle_tree_description">画一棵简单的树</string>
+    <string name="puzzle_boat">船</string>
+    <string name="puzzle_boat_description">创建一艘帆船</string>
+    <string name="puzzle_pentagon">五边形</string>
+    <string name="puzzle_pentagon_description">形成五边形状</string>
+    <string name="puzzle_octagon">八边形</string>
+    <string name="puzzle_octagon_description">创建八边形状</string>
+    <string name="puzzle_letter_a">字母A</string>
+    <string name="puzzle_letter_a_description">形成字母A</string>
+    <string name="puzzle_letter_w">字母W</string>
+    <string name="puzzle_letter_w_description">创建字母W</string>
+    <string name="puzzle_letter_z">字母Z</string>
+    <string name="puzzle_letter_z_description">画出字母Z</string>
+
+    <!-- Additional Hard Puzzles -->
+    <string name="puzzle_big_dipper">北斗七星</string>
+    <string name="puzzle_big_dipper_description">创建北斗七星座</string>
+    <string name="puzzle_little_dipper">小熊座</string>
+    <string name="puzzle_little_dipper_description">形成小熊座</string>
+    <string name="puzzle_scorpio">天蝎座</string>
+    <string name="puzzle_scorpio_description">画出天蝎座</string>
+    <string name="puzzle_leo">狮子座</string>
+    <string name="puzzle_leo_description">创建狮子座</string>
+    <string name="puzzle_sagittarius">射手座</string>
+    <string name="puzzle_sagittarius_description">形成射手座</string>
+    <string name="puzzle_snowflake">雪花</string>
+    <string name="puzzle_snowflake_description">创建雪花图案</string>
+    <string name="puzzle_spider_web">蜘蛛网</string>
+    <string name="puzzle_spider_web_description">编织蜘蛛网</string>
+    <string name="puzzle_celtic_knot">凯尔特结</string>
+    <string name="puzzle_celtic_knot_description">形成凯尔特结</string>
+    <string name="puzzle_infinity">无限符号</string>
+    <string name="puzzle_infinity_description">画出无限符号</string>
+    <string name="puzzle_spiral_galaxy">螺旋星系</string>
+    <string name="puzzle_spiral_galaxy_description">创建螺旋星系</string>
+    <string name="puzzle_crystal">水晶</string>
+    <string name="puzzle_crystal_description">形成水晶结构</string>
+    <string name="puzzle_lightning">闪电</string>
+    <string name="puzzle_lightning_description">创建闪电</string>
+    <string name="puzzle_compass_rose">罗盘玫瑰</string>
+    <string name="puzzle_compass_rose_description">画出罗盘玫瑰</string>
+
+    <!-- Additional Expert Puzzles -->
+    <string name="puzzle_cassiopeia">仙后座</string>
+    <string name="puzzle_cassiopeia_description">形成女王的宝座</string>
+    <string name="puzzle_cygnus">天鹅座</string>
+    <string name="puzzle_cygnus_description">创建天鹅座</string>
+    <string name="puzzle_pegasus">飞马座</string>
+    <string name="puzzle_pegasus_description">画出飞马座</string>
+    <string name="puzzle_draco">天龙座</string>
+    <string name="puzzle_draco_description">形成天龙座</string>
+    <string name="puzzle_andromeda">仙女座</string>
+    <string name="puzzle_andromeda_description">创建仙女座</string>
+    <string name="puzzle_perseus">英仙座</string>
+    <string name="puzzle_perseus_description">画出英雄座</string>
+    <string name="puzzle_gemini">双子座</string>
+    <string name="puzzle_gemini_description">创建双子座</string>
+    <string name="puzzle_taurus">金牛座</string>
+    <string name="puzzle_taurus_description">形成金牛座</string>
+    <string name="puzzle_virgo">处女座</string>
+    <string name="puzzle_virgo_description">画出处女座</string>
+    <string name="puzzle_double_helix">双螺旋</string>
+    <string name="puzzle_double_helix_description">创建DNA双螺旋</string>
+    <string name="puzzle_fractal_tree">分形树</string>
+    <string name="puzzle_fractal_tree_description">画出分形树图案</string>
+    <string name="puzzle_mobius_strip">莫比乌斯带</string>
+    <string name="puzzle_mobius_strip_description">形成莫比乌斯带</string>
+    <string name="puzzle_hypercube">超立方体</string>
+    <string name="puzzle_hypercube_description">创建4维超立方体投影</string>
+    <string name="puzzle_grand_finale">终极挑战</string>
+    <string name="puzzle_grand_finale_description">最终的星座挑战</string>
+
+    <string name="puzzle_red_giant_description">庞大的恒星包层</string>
+    <string name="puzzle_hourglass">沙漏</string>
+    <string name="puzzle_hourglass_description">创建沙漏形状</string>
+    <string name="puzzle_music_note">音符</string>
+    <string name="puzzle_music_note_description">画一个音符</string>
+    <string name="puzzle_key">钥匙</string>
+    <string name="puzzle_key_description">形成一把古老的钥匙</string>
+    <string name="puzzle_anchor">锚</string>
+    <string name="puzzle_anchor_description">抛下船锚</string>
+    <string name="puzzle_crescent_moon">新月</string>
+    <string name="puzzle_crescent_moon_description">塑造新月形状</string>
+    <string name="puzzle_phoenix">凤凰</string>
+    <string name="puzzle_phoenix_description">凤凰涅槃</string>
+    <string name="puzzle_dragon_head">龙头</string>
+    <string name="puzzle_dragon_head_description">唤醒巨龙</string>
+    <string name="puzzle_maze_pattern">迷宫图案</string>
+    <string name="puzzle_maze_pattern_description">穿越迷宫</string>
+    <string name="puzzle_constellation_map">星座图</string>
+    <string name="puzzle_constellation_map_description">绘制星图</string>
+    <string name="puzzle_yin_yang">阴阳</string>
+    <string name="puzzle_yin_yang_description">平衡阴阳之力</string>
+
+    <!-- Content Descriptions (Accessibility) -->
+    <string name="cd_back">返回</string>
+    <string name="cd_locked">已锁定</string>
+    <string name="cd_enable_vibration">开启振动</string>
+    <string name="cd_disable_vibration">关闭振动</string>
+    <string name="cd_unmute">开启声音</string>
+    <string name="cd_mute">静音</string>
+    <string name="cd_watch_ad">观看广告</string>
+
+    <!-- Language Selection -->
+    <string name="cd_language_selector">选择语言</string>
+    <string name="puzzle_supernova">超新星</string>
+    <string name="puzzle_supernova_description">解开一束璀璨的星芒</string>
+    <string name="puzzle_nebula">星云</string>
+    <string name="puzzle_nebula_description">穿梭于云雾般的星团</string>
+    <string name="puzzle_pulsar">脉冲星</string>
+    <string name="puzzle_pulsar_description">富有节奏的星辰图案</string>
+    <string name="puzzle_quasar">类星体</string>
+    <string name="puzzle_quasar_description">强光穿行于虚空</string>
+    <string name="puzzle_black_hole">黑洞</string>
+    <string name="puzzle_black_hole_description">绕开引力，连接星辰</string>
+    <string name="puzzle_event_horizon">星缘</string>
+    <string name="puzzle_event_horizon_description">漫游于湮灭边缘</string>
+    <string name="puzzle_wormhole">虫洞</string>
+    <string name="puzzle_wormhole_description">连接遥远时空</string>
+    <string name="puzzle_dark_matter">暗物质</string>
+    <string name="puzzle_dark_matter_description">描摹无形结构</string>
+    <string name="puzzle_exoplanet">系外行星</string>
+    <string name="puzzle_exoplanet_description">环绕轨道与凌日</string>
+    <string name="puzzle_red_giant">红巨星</string>
+
+    <!-- Game Stats -->
+</resources>

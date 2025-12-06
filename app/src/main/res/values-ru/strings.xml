@@ -1,0 +1,224 @@
+<resources>
+    <string name="app_name">Stellar Connect</string>
+
+    <!-- Common Actions -->
+    <string name="continue_button">Продолжить</string>
+    <string name="start_playing">Играть!</string>
+    <string name="skip_tutorial">Пропустить</string>
+
+    <!-- Main Screen -->
+    <string name="main_subtitle">Соединяй звёзды и решай головоломки</string>
+    <string name="play_button">Играть</string>
+    <string name="levels_button">Уровни</string>
+
+    <!-- Tutorial Messages -->
+    <string name="tutorial_welcome_title">Добро пожаловать!</string>
+    <string name="tutorial_welcome_message">Чтобы научиться играть, соединяйте звёзды в форме буквы L</string>
+    <string name="tutorial_select_star_title">Выберите звезду</string>
+    <string name="tutorial_select_star_message">Коснитесь первой звезды и проведите линию ко второй, чтобы соединить их.</string>
+    <string name="tutorial_great_job_title">Отлично!</string>
+    <string name="tutorial_great_job_message">Первое соединение готово! Теперь попробуем неверное.</string>
+    <string name="tutorial_wrong_connection_title">Неверное соединение</string>
+    <string name="tutorial_wrong_connection_message">Соедините звёзды по диагонали. Это неверно - посмотрим, что будет!</string>
+    <string name="tutorial_hearts_system_title">Система жизней</string>
+    <string name="tutorial_hearts_system_message">Вы потеряли жизнь! Неверные соединения стоят 1 жизнь.</string>
+    <string name="tutorial_hints_available_title">Доступны подсказки</string>
+    <string name="tutorial_hints_available_message">Застряли? Используйте подсказку. Попробуйте!</string>
+    <string name="tutorial_complete_puzzle_title">Завершите головоломку</string>
+    <string name="tutorial_complete_puzzle_message">Соедините звёзды, чтобы завершить созвездие.</string>
+    <string name="tutorial_complete_title">Обучение завершено!</string>
+    <string name="tutorial_complete_message">Отлично! Вы готовы к исследованию созвездий.</string>
+
+    <!-- Game Interface -->
+    <string name="no_hints_button">Нет подсказок</string>
+    <string name="ad_button">+1 (реклама)</string>
+    <string name="restart_button">Заново</string>
+
+    <!-- Completion Messages -->
+    <string name="completion_perfect">Идеально!</string>
+    <string name="completion_great_job">Отлично!</string>
+    <string name="completion_well_done">Молодец!</string>
+    <string name="completion_puzzle_complete">Готово!</string>
+    <string name="menu_button">Меню</string>
+    <string name="next_level_button">Далее</string>
+    <string name="back_to_menu_button">Меню</string>
+
+    <!-- Level Failed -->
+    <string name="level_failed_title">Нет жизней!</string>
+    <string name="level_failed_message">Получите жизни для продолжения!</string>
+    <string name="watch_ad_for_heart">Смотреть рекламу</string>
+    <string name="wait_button">Ждать %1$dм</string>
+
+    <!-- Level Selection -->
+    <string name="difficulty_easy">Легко</string>
+    <string name="difficulty_medium">Средне</string>
+    <string name="difficulty_hard">Сложно</string>
+    <string name="difficulty_expert">Эксперт</string>
+
+    <!-- Puzzle Names -->
+    <string name="puzzle_square">Квадрат</string>
+    <string name="puzzle_diamond">Ромб</string>
+    <string name="puzzle_house">Дом</string>
+    <string name="puzzle_star">Звезда</string>
+    <string name="puzzle_hexagon">Шестиугольник</string>
+    <string name="puzzle_orion">Орион</string>
+
+    <!-- Puzzle Descriptions -->
+    <string name="puzzle_square_description">Создайте квадрат</string>
+    <string name="puzzle_diamond_description">Сделайте ромб</string>
+    <string name="puzzle_house_description">Нарисуйте дом</string>
+    <string name="puzzle_star_description">Создайте звезду</string>
+    <string name="puzzle_hexagon_description">Сделайте шестиугольник</string>
+    <string name="puzzle_orion_description">Постройте пояс Ориона</string>
+
+    <!-- Additional Easy Puzzles -->
+    <string name="puzzle_triangle">Треугольник</string>
+    <string name="puzzle_triangle_description">Создайте простой треугольник</string>
+    <string name="puzzle_line">Линия</string>
+    <string name="puzzle_line_description">Соедините звёзды в линию</string>
+    <string name="puzzle_cross">Крест</string>
+    <string name="puzzle_cross_description">Сформируйте крест</string>
+    <string name="puzzle_arrow">Стрелка</string>
+    <string name="puzzle_arrow_description">Создайте стрелку вверх</string>
+    <string name="puzzle_lshape">L-образная фигура</string>
+    <string name="puzzle_lshape_description">Сформируйте букву L</string>
+    <string name="puzzle_bridge">Мост</string>
+    <string name="puzzle_bridge_description">Постройте мост через пропасть</string>
+    <string name="puzzle_circle">Круг</string>
+    <string name="puzzle_circle_description">Сформируйте круг из 6 звёзд</string>
+
+    <!-- Additional Medium Puzzles -->
+    <string name="puzzle_heart">Сердце</string>
+    <string name="puzzle_heart_description">Создайте форму сердца</string>
+    <string name="puzzle_butterfly">Бабочка</string>
+    <string name="puzzle_butterfly_description">Сформируйте бабочку</string>
+    <string name="puzzle_fish">Рыба</string>
+    <string name="puzzle_fish_description">Создайте простую рыбку</string>
+    <string name="puzzle_tree">Дерево</string>
+    <string name="puzzle_tree_description">Нарисуйте простое дерево</string>
+    <string name="puzzle_boat">Лодка</string>
+    <string name="puzzle_boat_description">Создайте парусник</string>
+    <string name="puzzle_pentagon">Пятиугольник</string>
+    <string name="puzzle_pentagon_description">Сформируйте пятиугольную фигуру</string>
+    <string name="puzzle_octagon">Восьмиугольник</string>
+    <string name="puzzle_octagon_description">Создайте восьмиугольную фигуру</string>
+    <string name="puzzle_letter_a">Буква А</string>
+    <string name="puzzle_letter_a_description">Сформируйте букву А</string>
+    <string name="puzzle_letter_w">Буква W</string>
+    <string name="puzzle_letter_w_description">Создайте букву W</string>
+    <string name="puzzle_letter_z">Буква Z</string>
+    <string name="puzzle_letter_z_description">Нарисуйте букву Z</string>
+
+    <!-- Additional Hard Puzzles -->
+    <string name="puzzle_big_dipper">Большая Медведица</string>
+    <string name="puzzle_big_dipper_description">Создайте созвездие Большой Медведицы</string>
+    <string name="puzzle_little_dipper">Малая Медведица</string>
+    <string name="puzzle_little_dipper_description">Сформируйте Малую Медведицу</string>
+    <string name="puzzle_scorpio">Скорпион</string>
+    <string name="puzzle_scorpio_description">Нарисуйте созвездие Скорпиона</string>
+    <string name="puzzle_leo">Лев</string>
+    <string name="puzzle_leo_description">Создайте созвездие Льва</string>
+    <string name="puzzle_sagittarius">Стрелец</string>
+    <string name="puzzle_sagittarius_description">Сформируйте созвездие Стрельца</string>
+    <string name="puzzle_snowflake">Снежинка</string>
+    <string name="puzzle_snowflake_description">Создайте узор снежинки</string>
+    <string name="puzzle_spider_web">Паутина</string>
+    <string name="puzzle_spider_web_description">Сплетите паутину</string>
+    <string name="puzzle_celtic_knot">Кельтский узел</string>
+    <string name="puzzle_celtic_knot_description">Сформируйте кельтский узел</string>
+    <string name="puzzle_infinity">Бесконечность</string>
+    <string name="puzzle_infinity_description">Нарисуйте символ бесконечности</string>
+    <string name="puzzle_spiral_galaxy">Спиральная галактика</string>
+    <string name="puzzle_spiral_galaxy_description">Создайте спиральную галактику</string>
+    <string name="puzzle_crystal">Кристалл</string>
+    <string name="puzzle_crystal_description">Сформируйте кристаллическую структуру</string>
+    <string name="puzzle_lightning">Молния</string>
+    <string name="puzzle_lightning_description">Создайте молнию</string>
+    <string name="puzzle_compass_rose">Роза ветров</string>
+    <string name="puzzle_compass_rose_description">Нарисуйте розу ветров</string>
+
+    <!-- Additional Expert Puzzles -->
+    <string name="puzzle_cassiopeia">Кассиопея</string>
+    <string name="puzzle_cassiopeia_description">Сформируйте трон Царицы</string>
+    <string name="puzzle_cygnus">Лебедь</string>
+    <string name="puzzle_cygnus_description">Создайте созвездие Лебедя</string>
+    <string name="puzzle_pegasus">Пегас</string>
+    <string name="puzzle_pegasus_description">Нарисуйте Крылатого Коня</string>
+    <string name="puzzle_draco">Дракон</string>
+    <string name="puzzle_draco_description">Сформируйте созвездие Дракона</string>
+    <string name="puzzle_andromeda">Андромеда</string>
+    <string name="puzzle_andromeda_description">Создайте созвездие Принцессы</string>
+    <string name="puzzle_perseus">Персей</string>
+    <string name="puzzle_perseus_description">Нарисуйте созвездие Героя</string>
+    <string name="puzzle_gemini">Близнецы</string>
+    <string name="puzzle_gemini_description">Создайте созвездие Близнецов</string>
+    <string name="puzzle_taurus">Телец</string>
+    <string name="puzzle_taurus_description">Сформируйте созвездие Тельца</string>
+    <string name="puzzle_virgo">Дева</string>
+    <string name="puzzle_virgo_description">Нарисуйте созвездие Девы</string>
+    <string name="puzzle_double_helix">Двойная спираль</string>
+    <string name="puzzle_double_helix_description">Создайте двойную спираль ДНК</string>
+    <string name="puzzle_fractal_tree">Фрактальное дерево</string>
+    <string name="puzzle_fractal_tree_description">Нарисуйте фрактальный узор дерева</string>
+    <string name="puzzle_mobius_strip">Лента Мёбиуса</string>
+    <string name="puzzle_mobius_strip_description">Сформируйте ленту Мёбиуса</string>
+    <string name="puzzle_hypercube">Гиперкуб</string>
+    <string name="puzzle_hypercube_description">Создайте проекцию 4D гиперкуба</string>
+    <string name="puzzle_grand_finale">Великий финал</string>
+    <string name="puzzle_grand_finale_description">Высшее испытание созвездий</string>
+
+    <string name="puzzle_red_giant_description">Исполинская звёздная оболочка</string>
+    <string name="puzzle_hourglass">Песочные часы</string>
+    <string name="puzzle_hourglass_description">Создайте форму песочных часов</string>
+    <string name="puzzle_music_note">Музыкальная нота</string>
+    <string name="puzzle_music_note_description">Нарисуйте музыкальную ноту</string>
+    <string name="puzzle_key">Ключ</string>
+    <string name="puzzle_key_description">Сформируйте древний ключ</string>
+    <string name="puzzle_anchor">Якорь</string>
+    <string name="puzzle_anchor_description">Бросьте якорь</string>
+    <string name="puzzle_crescent_moon">Полумесяц</string>
+    <string name="puzzle_crescent_moon_description">Сформируйте полумесяц</string>
+    <string name="puzzle_phoenix">Феникс</string>
+    <string name="puzzle_phoenix_description">Возрождение Феникса</string>
+    <string name="puzzle_dragon_head">Голова дракона</string>
+    <string name="puzzle_dragon_head_description">Пробудите дракона</string>
+    <string name="puzzle_maze_pattern">Узор лабиринта</string>
+    <string name="puzzle_maze_pattern_description">Пройдите лабиринт</string>
+    <string name="puzzle_constellation_map">Карта созвездий</string>
+    <string name="puzzle_constellation_map_description">Нанесите звёзды на карту</string>
+    <string name="puzzle_yin_yang">Инь-Ян</string>
+    <string name="puzzle_yin_yang_description">Уравновесьте силы</string>
+
+    <!-- Content Descriptions (Accessibility) -->
+    <string name="cd_back">Назад</string>
+    <string name="cd_locked">Заблокировано</string>
+    <string name="cd_enable_vibration">Включить вибрацию</string>
+    <string name="cd_disable_vibration">Выключить вибрацию</string>
+    <string name="cd_unmute">Включить звук</string>
+    <string name="cd_mute">Выключить звук</string>
+    <string name="cd_watch_ad">Смотреть рекламу</string>
+
+    <!-- Language Selection -->
+    <string name="cd_language_selector">Выбрать язык</string>
+    <string name="puzzle_supernova">Сверхновая</string>
+    <string name="puzzle_supernova_description">Разгадайте сияющий звездопад</string>
+    <string name="puzzle_nebula">Туманность</string>
+    <string name="puzzle_nebula_description">Пройдите сквозь туманность</string>
+    <string name="puzzle_pulsar">Пульсар</string>
+    <string name="puzzle_pulsar_description">Ритмичный звёздный узор</string>
+    <string name="puzzle_quasar">Квазар</string>
+    <string name="puzzle_quasar_description">Яркие лучи пронзают пустоту</string>
+    <string name="puzzle_black_hole">Чёрная дыра</string>
+    <string name="puzzle_black_hole_description">Изгибайте траектории вокруг гравитации</string>
+    <string name="puzzle_event_horizon">Горизонт событий</string>
+    <string name="puzzle_event_horizon_description">На грани забвения</string>
+    <string name="puzzle_wormhole">Червоточина</string>
+    <string name="puzzle_wormhole_description">Соединяя далёкие точки в космосе</string>
+    <string name="puzzle_dark_matter">Тёмная материя</string>
+    <string name="puzzle_dark_matter_description">Прочерти невидимую структуру</string>
+    <string name="puzzle_exoplanet">Экзопланета</string>
+    <string name="puzzle_exoplanet_description">Орбиты и транзиты</string>
+    <string name="puzzle_red_giant">Красный гигант</string>
+
+    <!-- Game Stats -->
+</resources>

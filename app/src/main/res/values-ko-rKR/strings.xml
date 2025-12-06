@@ -1,0 +1,224 @@
+<resources>
+    <string name="app_name">스텔라 커넥트</string>
+
+    <!-- Common Actions -->
+    <string name="continue_button">계속</string>
+    <string name="start_playing">시작하기!</string>
+    <string name="skip_tutorial">건너뛰기</string>
+
+    <!-- Main Screen -->
+    <string name="main_subtitle">별을 연결해 퍼즐을 풀어보세요</string>
+    <string name="play_button">플레이</string>
+    <string name="levels_button">레벨</string>
+
+    <!-- Tutorial Messages -->
+    <string name="tutorial_welcome_title">환영합니다!</string>
+    <string name="tutorial_welcome_message">별들을 연결하여 L자 모양을 만들면서 플레이 방법을 배워보세요.</string>
+    <string name="tutorial_select_star_title">별 선택</string>
+    <string name="tutorial_select_star_message">첫 번째 별을 터치한 후 두 번째 별까지 선을 그어 연결하세요.</string>
+    <string name="tutorial_great_job_title">잘했어요!</string>
+    <string name="tutorial_great_job_message">첫 연결 성공! 이제 잘못된 연결을 해봅시다.</string>
+    <string name="tutorial_wrong_connection_title">잘못된 연결 시도</string>
+    <string name="tutorial_wrong_connection_message">별을 대각선으로 연결해보세요. 무슨 일이 일어나는지 봅시다!</string>
+    <string name="tutorial_hearts_system_title">하트 시스템</string>
+    <string name="tutorial_hearts_system_message">하트를 잃었어요! 잘못된 연결은 하트 1개를 소모합니다.</string>
+    <string name="tutorial_hints_available_title">힌트 사용 가능</string>
+    <string name="tutorial_hints_available_message">막혔나요? 힌트로 연결을 확인하세요. 써보세요!</string>
+    <string name="tutorial_complete_puzzle_title">퍼즐 완성</string>
+    <string name="tutorial_complete_puzzle_message">별들을 연결해서 별자리를 완성하세요.</string>
+    <string name="tutorial_complete_title">튜토리얼 완료!</string>
+    <string name="tutorial_complete_message">좋아요! 이제 별자리를 탐험할 준비가 되었어요.</string>
+
+    <!-- Game Interface -->
+    <string name="no_hints_button">힌트 없음</string>
+    <string name="ad_button">+1 (광고)</string>
+    <string name="restart_button">다시하기</string>
+
+    <!-- Completion Messages -->
+    <string name="completion_perfect">완벽해요!</string>
+    <string name="completion_great_job">훌륭해요!</string>
+    <string name="completion_well_done">잘했어요!</string>
+    <string name="completion_puzzle_complete">완성!</string>
+    <string name="menu_button">메뉴</string>
+    <string name="next_level_button">다음</string>
+    <string name="back_to_menu_button">메뉴</string>
+
+    <!-- Level Failed -->
+    <string name="level_failed_title">하트 부족!</string>
+    <string name="level_failed_message">계속하려면 하트가 필요해요!</string>
+    <string name="watch_ad_for_heart">광고 보기</string>
+    <string name="wait_button">%1$d분 대기</string>
+
+    <!-- Level Selection -->
+    <string name="difficulty_easy">쉬움</string>
+    <string name="difficulty_medium">보통</string>
+    <string name="difficulty_hard">어려움</string>
+    <string name="difficulty_expert">전문가</string>
+
+    <!-- Puzzle Names -->
+    <string name="puzzle_square">사각형</string>
+    <string name="puzzle_diamond">다이아몬드</string>
+    <string name="puzzle_house">집</string>
+    <string name="puzzle_star">별</string>
+    <string name="puzzle_hexagon">육각형</string>
+    <string name="puzzle_orion">오리온</string>
+
+    <!-- Puzzle Descriptions -->
+    <string name="puzzle_square_description">사각형 만들기</string>
+    <string name="puzzle_diamond_description">다이아몬드 만들기</string>
+    <string name="puzzle_house_description">집 그리기</string>
+    <string name="puzzle_star_description">별 만들기</string>
+    <string name="puzzle_hexagon_description">육각형 만들기</string>
+    <string name="puzzle_orion_description">오리온자리 만들기</string>
+
+    <!-- Additional Easy Puzzles -->
+    <string name="puzzle_triangle">삼각형</string>
+    <string name="puzzle_triangle_description">간단한 삼각형 만들기</string>
+    <string name="puzzle_line">선</string>
+    <string name="puzzle_line_description">별들을 일직선으로 연결하기</string>
+    <string name="puzzle_cross">십자가</string>
+    <string name="puzzle_cross_description">십자가 모양 만들기</string>
+    <string name="puzzle_arrow">화살표</string>
+    <string name="puzzle_arrow_description">위쪽을 가리키는 화살표 만들기</string>
+    <string name="puzzle_lshape">L자 모양</string>
+    <string name="puzzle_lshape_description">L자 모양 만들기</string>
+    <string name="puzzle_bridge">다리</string>
+    <string name="puzzle_bridge_description">틈을 가로지르는 다리 만들기</string>
+    <string name="puzzle_circle">원</string>
+    <string name="puzzle_circle_description">6개의 별로 원 만들기</string>
+
+    <!-- Additional Medium Puzzles -->
+    <string name="puzzle_heart">하트</string>
+    <string name="puzzle_heart_description">하트 모양 만들기</string>
+    <string name="puzzle_butterfly">나비</string>
+    <string name="puzzle_butterfly_description">나비 모양 만들기</string>
+    <string name="puzzle_fish">물고기</string>
+    <string name="puzzle_fish_description">간단한 물고기 만들기</string>
+    <string name="puzzle_tree">나무</string>
+    <string name="puzzle_tree_description">간단한 나무 그리기</string>
+    <string name="puzzle_boat">배</string>
+    <string name="puzzle_boat_description">돛단배 만들기</string>
+    <string name="puzzle_pentagon">오각형</string>
+    <string name="puzzle_pentagon_description">다섯 면의 도형 만들기</string>
+    <string name="puzzle_octagon">팔각형</string>
+    <string name="puzzle_octagon_description">여덟 면의 도형 만들기</string>
+    <string name="puzzle_letter_a">문자 A</string>
+    <string name="puzzle_letter_a_description">알파벳 A 만들기</string>
+    <string name="puzzle_letter_w">문자 W</string>
+    <string name="puzzle_letter_w_description">알파벳 W 만들기</string>
+    <string name="puzzle_letter_z">문자 Z</string>
+    <string name="puzzle_letter_z_description">알파벳 Z 그리기</string>
+
+    <!-- Additional Hard Puzzles -->
+    <string name="puzzle_big_dipper">북두칠성</string>
+    <string name="puzzle_big_dipper_description">북두칠성 별자리 만들기</string>
+    <string name="puzzle_little_dipper">작은곰자리</string>
+    <string name="puzzle_little_dipper_description">작은곰자리 만들기</string>
+    <string name="puzzle_scorpio">전갈자리</string>
+    <string name="puzzle_scorpio_description">전갈자리 별자리 그리기</string>
+    <string name="puzzle_leo">사자자리</string>
+    <string name="puzzle_leo_description">사자자리 만들기</string>
+    <string name="puzzle_sagittarius">궁수자리</string>
+    <string name="puzzle_sagittarius_description">궁수자리 만들기</string>
+    <string name="puzzle_snowflake">눈송이</string>
+    <string name="puzzle_snowflake_description">눈송이 무늬 만들기</string>
+    <string name="puzzle_spider_web">거미줄</string>
+    <string name="puzzle_spider_web_description">거미줄 짜기</string>
+    <string name="puzzle_celtic_knot">켈트 매듭</string>
+    <string name="puzzle_celtic_knot_description">켈트 매듭 만들기</string>
+    <string name="puzzle_infinity">무한대</string>
+    <string name="puzzle_infinity_description">무한대 기호 그리기</string>
+    <string name="puzzle_spiral_galaxy">나선 은하</string>
+    <string name="puzzle_spiral_galaxy_description">나선 은하 만들기</string>
+    <string name="puzzle_crystal">크리스탈</string>
+    <string name="puzzle_crystal_description">크리스탈 구조 만들기</string>
+    <string name="puzzle_lightning">번개</string>
+    <string name="puzzle_lightning_description">번개 만들기</string>
+    <string name="puzzle_compass_rose">나침반 장미</string>
+    <string name="puzzle_compass_rose_description">나침반 장미 그리기</string>
+
+    <!-- Additional Expert Puzzles -->
+    <string name="puzzle_cassiopeia">카시오페이아자리</string>
+    <string name="puzzle_cassiopeia_description">여왕의 왕좌 만들기</string>
+    <string name="puzzle_cygnus">백조자리</string>
+    <string name="puzzle_cygnus_description">백조자리 별자리 만들기</string>
+    <string name="puzzle_pegasus">페가수스자리</string>
+    <string name="puzzle_pegasus_description">날개 달린 말 그리기</string>
+    <string name="puzzle_draco">용자리</string>
+    <string name="puzzle_draco_description">용자리 별자리 만들기</string>
+    <string name="puzzle_andromeda">안드로메다자리</string>
+    <string name="puzzle_andromeda_description">공주자리 만들기</string>
+    <string name="puzzle_perseus">페르세우스자리</string>
+    <string name="puzzle_perseus_description">영웅자리 그리기</string>
+    <string name="puzzle_gemini">쌍둥이자리</string>
+    <string name="puzzle_gemini_description">쌍둥이자리 만들기</string>
+    <string name="puzzle_taurus">황소자리</string>
+    <string name="puzzle_taurus_description">황소자리 만들기</string>
+    <string name="puzzle_virgo">처녀자리</string>
+    <string name="puzzle_virgo_description">처녀자리 그리기</string>
+    <string name="puzzle_double_helix">이중 나선</string>
+    <string name="puzzle_double_helix_description">DNA 이중 나선 만들기</string>
+    <string name="puzzle_fractal_tree">프랙탈 나무</string>
+    <string name="puzzle_fractal_tree_description">프랙탈 나무 무늬 그리기</string>
+    <string name="puzzle_mobius_strip">뫼비우스의 띠</string>
+    <string name="puzzle_mobius_strip_description">뫼비우스의 띠 만들기</string>
+    <string name="puzzle_hypercube">하이퍼큐브</string>
+    <string name="puzzle_hypercube_description">4차원 하이퍼큐브 투영 만들기</string>
+    <string name="puzzle_grand_finale">그랜드 피날레</string>
+    <string name="puzzle_grand_finale_description">궁극의 별자리 도전</string>
+
+    <string name="puzzle_red_giant_description">거대한 항성 외피</string>
+    <string name="puzzle_hourglass">모래시계</string>
+    <string name="puzzle_hourglass_description">모래시계 모양 만들기</string>
+    <string name="puzzle_music_note">음표</string>
+    <string name="puzzle_music_note_description">음표를 그리세요</string>
+    <string name="puzzle_key">열쇠</string>
+    <string name="puzzle_key_description">고대의 열쇠 만들기</string>
+    <string name="puzzle_anchor">닻</string>
+    <string name="puzzle_anchor_description">닻을 내리세요</string>
+    <string name="puzzle_crescent_moon">초승달</string>
+    <string name="puzzle_crescent_moon_description">초승달 모양 만들기</string>
+    <string name="puzzle_phoenix">불사조</string>
+    <string name="puzzle_phoenix_description">불사조의 부활</string>
+    <string name="puzzle_dragon_head">용의 머리</string>
+    <string name="puzzle_dragon_head_description">용을 깨우세요</string>
+    <string name="puzzle_maze_pattern">미로 패턴</string>
+    <string name="puzzle_maze_pattern_description">미로를 탐험하세요</string>
+    <string name="puzzle_constellation_map">별자리 지도</string>
+    <string name="puzzle_constellation_map_description">별들을 차트로 만들기</string>
+    <string name="puzzle_yin_yang">음양</string>
+    <string name="puzzle_yin_yang_description">힘의 균형을 맞추세요</string>
+
+    <!-- Content Descriptions (Accessibility) -->
+    <string name="cd_back">뒤로</string>
+    <string name="cd_locked">잠김</string>
+    <string name="cd_enable_vibration">진동 켜기</string>
+    <string name="cd_disable_vibration">진동 끄기</string>
+    <string name="cd_unmute">소리 켜기</string>
+    <string name="cd_mute">음소거</string>
+    <string name="cd_watch_ad">광고 보기</string>
+
+    <!-- Language Selection -->
+    <string name="cd_language_selector">언어 선택</string>
+    <string name="puzzle_supernova">초신성</string>
+    <string name="puzzle_supernova_description">찬란한 별빛을 펼쳐라</string>
+    <string name="puzzle_nebula">성운</string>
+    <string name="puzzle_nebula_description">구름 같은 성운을 헤쳐나가세요</string>
+    <string name="puzzle_pulsar">펄서</string>
+    <string name="puzzle_pulsar_description">율동감 있는 별자리</string>
+    <string name="puzzle_quasar">퀘이사</string>
+    <string name="puzzle_quasar_description">허공을 가로지르는 강렬한 빛줄기</string>
+    <string name="puzzle_black_hole">블랙홀</string>
+    <string name="puzzle_black_hole_description">중력을 피해 경로를 그리세요</string>
+    <string name="puzzle_event_horizon">이벤트 호라이즌</string>
+    <string name="puzzle_event_horizon_description">망각의 가장자리를 거닐다</string>
+    <string name="puzzle_wormhole">웜홀</string>
+    <string name="puzzle_wormhole_description">공간의 두 지점을 잇다</string>
+    <string name="puzzle_dark_matter">암흑 물질</string>
+    <string name="puzzle_dark_matter_description">보이지 않는 구조를 추적하다</string>
+    <string name="puzzle_exoplanet">외계 행성</string>
+    <string name="puzzle_exoplanet_description">궤도와 통과 경로</string>
+    <string name="puzzle_red_giant">적색 거성</string>
+
+    <!-- Game Stats -->
+</resources>

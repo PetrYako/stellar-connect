@@ -1,0 +1,224 @@
+<resources>
+    <string name="app_name">स्टेलर कनेक्ट</string>
+
+    <!-- Common Actions -->
+    <string name="continue_button">आगे</string>
+    <string name="start_playing">खेलें!</string>
+    <string name="skip_tutorial">छोड़ें</string>
+
+    <!-- Main Screen -->
+    <string name="main_subtitle">तारों को जोड़कर पहेली हल करें</string>
+    <string name="play_button">खेलें</string>
+    <string name="levels_button">स्तर</string>
+
+    <!-- Tutorial Messages -->
+    <string name="tutorial_welcome_title">स्वागत!</string>
+    <string name="tutorial_welcome_message">L-आकार बनाने के लिए तारों को जोड़कर खेलना सीखें।</string>
+    <string name="tutorial_select_star_title">तारा चुनें</string>
+    <string name="tutorial_select_star_message">पहले तारे को छुएं और उन्हें जोड़ने के लिए दूसरे तारे तक एक रेखा खींचें।</string>
+    <string name="tutorial_great_job_title">बढ़िया!</string>
+    <string name="tutorial_great_job_message">पहला जोड़ बना! अब एक गलत कोशिश करें।</string>
+    <string name="tutorial_wrong_connection_title">गलत जोड़ आज़माएं</string>
+    <string name="tutorial_wrong_connection_message">इन तारों को तिरछे जोड़ें। यह गलत है - देखें क्या होता है!</string>
+    <string name="tutorial_hearts_system_title">हार्ट सिस्टम</string>
+    <string name="tutorial_hearts_system_message">एक हार्ट गया! गलत जोड़ से 1 हार्ट घटता है।</string>
+    <string name="tutorial_hints_available_title">संकेत उपलब्ध</string>
+    <string name="tutorial_hints_available_message">अटके? संकेत से एक जोड़ देखें। आज़माएं!</string>
+    <string name="tutorial_complete_puzzle_title">पहेली पूरी करें</string>
+    <string name="tutorial_complete_puzzle_message">तारों को जोड़कर नक्षत्र पूरा करें।</string>
+    <string name="tutorial_complete_title">ट्यूटोरियल पूर्ण!</string>
+    <string name="tutorial_complete_message">शाबाश! अब आप नक्षत्र खोजने को तैयार हैं।</string>
+
+    <!-- Game Interface -->
+    <string name="no_hints_button">संकेत नहीं</string>
+    <string name="ad_button">+1 (विज्ञापन)</string>
+    <string name="restart_button">फिर से</string>
+
+    <!-- Completion Messages -->
+    <string name="completion_perfect">परफेक्ट!</string>
+    <string name="completion_great_job">शाबाश!</string>
+    <string name="completion_well_done">बहुत बढ़िया!</string>
+    <string name="completion_puzzle_complete">पूर्ण!</string>
+    <string name="menu_button">मेन्यू</string>
+    <string name="next_level_button">अगला</string>
+    <string name="back_to_menu_button">मेन्यू</string>
+
+    <!-- Level Failed -->
+    <string name="level_failed_title">हार्ट खत्म!</string>
+    <string name="level_failed_message">जारी रखने के लिए और हार्ट लें!</string>
+    <string name="watch_ad_for_heart">विज्ञापन देखें</string>
+    <string name="wait_button">%1$dम प्रतीक्षा</string>
+
+    <!-- Level Selection -->
+    <string name="difficulty_easy">आसान</string>
+    <string name="difficulty_medium">मध्यम</string>
+    <string name="difficulty_hard">कठिन</string>
+    <string name="difficulty_expert">विशेषज्ञ</string>
+
+    <!-- Puzzle Names -->
+    <string name="puzzle_square">वर्ग</string>
+    <string name="puzzle_diamond">हीरा</string>
+    <string name="puzzle_house">घर</string>
+    <string name="puzzle_star">तारा</string>
+    <string name="puzzle_hexagon">षट्कोण</string>
+    <string name="puzzle_orion">मृगशीर्ष</string>
+
+    <!-- Puzzle Descriptions -->
+    <string name="puzzle_square_description">वर्ग बनाएं</string>
+    <string name="puzzle_diamond_description">हीरा बनाएं</string>
+    <string name="puzzle_house_description">घर बनाएं</string>
+    <string name="puzzle_star_description">तारा बनाएं</string>
+    <string name="puzzle_hexagon_description">षट्कोण बनाएं</string>
+    <string name="puzzle_orion_description">मृगशीर्ष की पट्टी बनाएं</string>
+
+    <!-- Additional Easy Puzzles -->
+    <string name="puzzle_triangle">त्रिकोण</string>
+    <string name="puzzle_triangle_description">एक साधारण त्रिकोण बनाएं</string>
+    <string name="puzzle_line">रेखा</string>
+    <string name="puzzle_line_description">तारों को एक रेखा में जोड़ें</string>
+    <string name="puzzle_cross">क्रॉस</string>
+    <string name="puzzle_cross_description">एक क्रॉस आकार बनाएं</string>
+    <string name="puzzle_arrow">तीर</string>
+    <string name="puzzle_arrow_description">ऊपर की ओर इशारा करता तीर बनाएं</string>
+    <string name="puzzle_lshape">L-आकार</string>
+    <string name="puzzle_lshape_description">एक L आकार बनाएं</string>
+    <string name="puzzle_bridge">पुल</string>
+    <string name="puzzle_bridge_description">अंतराल के पार एक पुल बनाएं</string>
+    <string name="puzzle_circle">वृत्त</string>
+    <string name="puzzle_circle_description">6 तारों से एक वृत्त बनाएं</string>
+
+    <!-- Additional Medium Puzzles -->
+    <string name="puzzle_heart">दिल</string>
+    <string name="puzzle_heart_description">एक दिल का आकार बनाएं</string>
+    <string name="puzzle_butterfly">तितली</string>
+    <string name="puzzle_butterfly_description">एक तितली का आकार बनाएं</string>
+    <string name="puzzle_fish">मछली</string>
+    <string name="puzzle_fish_description">एक साधारण मछली बनाएं</string>
+    <string name="puzzle_tree">पेड़</string>
+    <string name="puzzle_tree_description">एक साधारण पेड़ बनाएं</string>
+    <string name="puzzle_boat">नाव</string>
+    <string name="puzzle_boat_description">एक पाल वाली नाव बनाएं</string>
+    <string name="puzzle_pentagon">पंचभुज</string>
+    <string name="puzzle_pentagon_description">पांच भुजाओं वाला आकार बनाएं</string>
+    <string name="puzzle_octagon">अष्टभुज</string>
+    <string name="puzzle_octagon_description">आठ भुजाओं वाला आकार बनाएं</string>
+    <string name="puzzle_letter_a">अक्षर A</string>
+    <string name="puzzle_letter_a_description">अक्षर A बनाएं</string>
+    <string name="puzzle_letter_w">अक्षर W</string>
+    <string name="puzzle_letter_w_description">अक्षर W बनाएं</string>
+    <string name="puzzle_letter_z">अक्षर Z</string>
+    <string name="puzzle_letter_z_description">अक्षर Z बनाएं</string>
+
+    <!-- Additional Hard Puzzles -->
+    <string name="puzzle_big_dipper">सप्तर्षि मंडल</string>
+    <string name="puzzle_big_dipper_description">सप्तर्षि तारामंडल बनाएं</string>
+    <string name="puzzle_little_dipper">लघु सप्तर्षि</string>
+    <string name="puzzle_little_dipper_description">लघु सप्तर्षि मंडल बनाएं</string>
+    <string name="puzzle_scorpio">वृश्चिक</string>
+    <string name="puzzle_scorpio_description">वृश्चिक तारामंडल बनाएं</string>
+    <string name="puzzle_leo">सिंह</string>
+    <string name="puzzle_leo_description">सिंह तारामंडल बनाएं</string>
+    <string name="puzzle_sagittarius">धनु</string>
+    <string name="puzzle_sagittarius_description">धनुर्धर तारामंडल बनाएं</string>
+    <string name="puzzle_snowflake">हिमकण</string>
+    <string name="puzzle_snowflake_description">एक हिमकण पैटर्न बनाएं</string>
+    <string name="puzzle_spider_web">मकड़ी का जाला</string>
+    <string name="puzzle_spider_web_description">एक मकड़ी का जाला बुनें</string>
+    <string name="puzzle_celtic_knot">केल्टिक गांठ</string>
+    <string name="puzzle_celtic_knot_description">एक केल्टिक गांठ बनाएं</string>
+    <string name="puzzle_infinity">अनंत</string>
+    <string name="puzzle_infinity_description">अनंत का चिन्ह बनाएं</string>
+    <string name="puzzle_spiral_galaxy">सर्पिल आकाशगंगा</string>
+    <string name="puzzle_spiral_galaxy_description">एक सर्पिल आकाशगंगा बनाएं</string>
+    <string name="puzzle_crystal">क्रिस्टल</string>
+    <string name="puzzle_crystal_description">एक क्रिस्टल संरचना बनाएं</string>
+    <string name="puzzle_lightning">बिजली</string>
+    <string name="puzzle_lightning_description">एक बिजली की चमक बनाएं</string>
+    <string name="puzzle_compass_rose">दिशा सूचक</string>
+    <string name="puzzle_compass_rose_description">एक दिशा सूचक बनाएं</string>
+
+    <!-- Additional Expert Puzzles -->
+    <string name="puzzle_cassiopeia">शर्मिष्ठा</string>
+    <string name="puzzle_cassiopeia_description">रानी का सिंहासन बनाएं</string>
+    <string name="puzzle_cygnus">हंस</string>
+    <string name="puzzle_cygnus_description">हंस तारामंडल बनाएं</string>
+    <string name="puzzle_pegasus">पखराज</string>
+    <string name="puzzle_pegasus_description">पंखों वाला घोड़ा बनाएं</string>
+    <string name="puzzle_draco">अजगर</string>
+    <string name="puzzle_draco_description">अजगर तारामंडल बनाएं</string>
+    <string name="puzzle_andromeda">देवयानी</string>
+    <string name="puzzle_andromeda_description">राजकुमारी तारामंडल बनाएं</string>
+    <string name="puzzle_perseus">परशु</string>
+    <string name="puzzle_perseus_description">वीर तारामंडल बनाएं</string>
+    <string name="puzzle_gemini">मिथुन</string>
+    <string name="puzzle_gemini_description">जुड़वाँ तारामंडल बनाएं</string>
+    <string name="puzzle_taurus">वृषभ</string>
+    <string name="puzzle_taurus_description">बैल तारामंडल बनाएं</string>
+    <string name="puzzle_virgo">कन्या</string>
+    <string name="puzzle_virgo_description">कन्या तारामंडल बनाएं</string>
+    <string name="puzzle_double_helix">द्विक कुंडली</string>
+    <string name="puzzle_double_helix_description">डीएनए द्विक कुंडली बनाएं</string>
+    <string name="puzzle_fractal_tree">फ्रैक्टल वृक्ष</string>
+    <string name="puzzle_fractal_tree_description">एक फ्रैक्टल वृक्ष पैटर्न बनाएं</string>
+    <string name="puzzle_mobius_strip">मोबियस पट्टी</string>
+    <string name="puzzle_mobius_strip_description">एक मोबियस पट्टी बनाएं</string>
+    <string name="puzzle_hypercube">हाइपरक्यूब</string>
+    <string name="puzzle_hypercube_description">4D हाइपरक्यूब प्रक्षेपण बनाएं</string>
+    <string name="puzzle_grand_finale">महान समापन</string>
+    <string name="puzzle_grand_finale_description">परम तारामंडल चुनौती</string>
+
+    <string name="puzzle_red_giant_description">एक विशाल तारकीय आवरण</string>
+    <string name="puzzle_hourglass">रेत घड़ी</string>
+    <string name="puzzle_hourglass_description">रेत घड़ी का आकार बनाएं</string>
+    <string name="puzzle_music_note">संगीत स्वर</string>
+    <string name="puzzle_music_note_description">एक संगीत नोट बनाएं</string>
+    <string name="puzzle_key">चाबी</string>
+    <string name="puzzle_key_description">एक प्राचीन चाबी बनाएं</string>
+    <string name="puzzle_anchor">लंगर</string>
+    <string name="puzzle_anchor_description">लंगर डालें</string>
+    <string name="puzzle_crescent_moon">अर्धचंद्र</string>
+    <string name="puzzle_crescent_moon_description">अर्धचंद्र का आकार बनाएं</string>
+    <string name="puzzle_phoenix">फीनिक्स</string>
+    <string name="puzzle_phoenix_description">फीनिक्स का उदय</string>
+    <string name="puzzle_dragon_head">ड्रैगन का सिर</string>
+    <string name="puzzle_dragon_head_description">ड्रैगन को जगाएं</string>
+    <string name="puzzle_maze_pattern">भूलभुलैया पैटर्न</string>
+    <string name="puzzle_maze_pattern_description">भूलभुलैया में नेविगेट करें</string>
+    <string name="puzzle_constellation_map">नक्षत्र मानचित्र</string>
+    <string name="puzzle_constellation_map_description">तारों का मानचित्र बनाएं</string>
+    <string name="puzzle_yin_yang">यिन यांग</string>
+    <string name="puzzle_yin_yang_description">शक्तियों को संतुलित करें</string>
+
+    <!-- Content Descriptions (Accessibility) -->
+    <string name="cd_back">वापस</string>
+    <string name="cd_locked">लॉक</string>
+    <string name="cd_enable_vibration">वाइब्रेशन चालू करें</string>
+    <string name="cd_disable_vibration">वाइब्रेशन बंद करें</string>
+    <string name="cd_unmute">आवाज़ चालू</string>
+    <string name="cd_mute">म्यूट</string>
+    <string name="cd_watch_ad">विज्ञापन देखें</string>
+
+    <!-- Language Selection -->
+    <string name="cd_language_selector">भाषा चुनें</string>
+    <string name="puzzle_supernova">सुपरनोवा</string>
+    <string name="puzzle_supernova_description">एक देदीप्यमान तारापुंज को उजागर करें</string>
+    <string name="puzzle_nebula">नीहारिका</string>
+    <string name="puzzle_nebula_description">बादलों के झुंड के बीच से गुज़रें</string>
+    <string name="puzzle_pulsar">पल्सर</string>
+    <string name="puzzle_pulsar_description">तारों का एक लयबद्ध प्रतिरूप</string>
+    <string name="puzzle_quasar">क्वासर</string>
+    <string name="puzzle_quasar_description">शून्य को चीरती तीव्र किरणें</string>
+    <string name="puzzle_black_hole">श्याम विवर</string>
+    <string name="puzzle_black_hole_description">गुरुत्वाकर्षण से बचकर रास्ते बनाएँ</string>
+    <string name="puzzle_event_horizon">घटना क्षितिज</string>
+    <string name="puzzle_event_horizon_description">विस्मृति के कगार पर पहुँचो</string>
+    <string name="puzzle_wormhole">वर्महोल</string>
+    <string name="puzzle_wormhole_description">अंतरिक्ष के दूर स्थित बिंदुओं को जोड़ो</string>
+    <string name="puzzle_dark_matter">डार्क मैटर</string>
+    <string name="puzzle_dark_matter_description">अनदेखी संरचना का पता लगाओ</string>
+    <string name="puzzle_exoplanet">बाह्यग्रह</string>
+    <string name="puzzle_exoplanet_description">चक्कर लगाते रास्ते और पारगमन</string>
+    <string name="puzzle_red_giant">लाल दानव तारा</string>
+
+    <!-- Game Stats -->
+</resources>
